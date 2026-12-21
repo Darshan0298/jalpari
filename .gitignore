@@ -1,0 +1,8 @@
+node_modules/
+android/android/app/build/
+android/android/build/
+android/android/.gradle/
+android/android/local.properties
+android/android/capacitor-cordova-android-plugins/build/
+__pycache__/
+.DS_Store

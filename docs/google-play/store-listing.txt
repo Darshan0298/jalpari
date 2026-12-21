@@ -1,0 +1,76 @@
+JALPARI - GOOGLE PLAY STORE LISTING
+Copy each part into Play Console > Grow users > Store presence > Main store listing.
+
+
+APP NAME (max 30 characters)
+----------------------------
+Jalpari: Koi River Run
+
+(Or just "Jalpari" if you prefer the short name.)
+
+
+SHORT DESCRIPTION (max 80 characters)
+-------------------------------------
+Guide a koi up an endless river. Dive under nets, dodge danger, beat your best!
+
+
+FULL DESCRIPTION (max 4,000 characters)
+---------------------------------------
+Jalpari is an endless river runner with a twist: you can dive.
+
+Guide a bright koi upstream through a living river. Drag to steer, then tap to dive under fishing nets, floating logs and the heron's strike. The further you swim, the faster the current flows, and new dangers join the river.
+
+How to play
+• Drag anywhere to steer, so your finger never covers the koi
+• Tap to dive and slip under anything floating on the surface
+• Chain golden pellets to raise your multiplier up to ×8
+• Grab blue gems while diving for bonus points
+• Pop bubbles for a shield, magnet, tide rush or double points
+
+Dangers that join as you swim
+• Rocks and floating logs
+• Fishing nets stretched across the river
+• Pike that hunt you from upstream
+• Electric eels that only strike when you dive
+• The heron, whose shadow grows before it strikes
+• Whirlpools that pull you toward the middle
+
+Features
+• One-thumb controls made for phones
+• A current that never stops speeding up
+• Bonus points for close calls and clean dodges
+• A hand-drawn river with lily pads, lotus flowers and grassy banks
+• Plays offline, no account needed
+• No ads and no tracking
+
+How far upstream can you swim?
+
+
+OTHER PLAY CONSOLE ANSWERS
+--------------------------
+App or game:            Game
+Free or paid:           Free
+Category:               Arcade
+Tags (pick up to 5):    Arcade, Casual, Endless runner, Offline, Single player
+Contains ads:           No
+Data safety:            No data collected, no data shared
+App access:             All functionality is available without special access
+Content rating:         Answer the questionnaire honestly. The game has cartoon
+                        animals and no blood, gore, gambling, chat or purchases.
+Target audience:        Choose the ages you really want to reach. Choosing ages
+                        under 13 brings Google's stricter Families rules, which
+                        matter most if you add ads later.
+Privacy policy URL:     The web address where you post privacy-policy.html
+Contact email:          Your email (shown publicly on the store page)
+
+
+GRAPHICS IN THIS FOLDER
+-----------------------
+App icon (512 x 512):          store-icon-512.png
+Feature graphic (1024 x 500):  feature-graphic-1024x500.png
+Phone screenshots (1080 x 1920, upload in this order):
+  screenshot-1.png  Tap to dive under nets
+  screenshot-2.png  Chain pellets for ×8 combos
+  screenshot-3.png  Dodge the heron's strike
+  screenshot-4.png  The river keeps speeding up
+  screenshot-5.png  Swim the endless river

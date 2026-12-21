@@ -1,0 +1,62 @@
+JALPARI - ITCH.IO PAGE
+Fill these in at itch.io > Dashboard > Create new project.
+
+
+TITLE
+-----
+Jalpari
+
+
+SHORT DESCRIPTION OR TAGLINE
+----------------------------
+Guide a koi up an endless river. Dive, dodge, and beat your best.
+
+
+CLASSIFICATION AND KIND
+-----------------------
+Classification:  Games
+Kind of project: HTML
+
+
+UPLOAD
+------
+Upload jalpari-itchio.zip and tick "This file will be played in the browser".
+
+
+EMBED OPTIONS
+-------------
+Viewport dimensions:  540 x 860
+Tick:                 Mobile friendly (orientation: Portrait)
+Tick:                 Fullscreen button
+Tick:                 Automatically start on page load
+
+
+COVER IMAGE
+-----------
+itch-cover-1260x1000.png
+
+
+DESCRIPTION
+-----------
+Jalpari is an endless river runner with a twist: you can dive.
+
+Guide a bright koi upstream. Drag or move the mouse to steer, and tap, click or press Space to dive under fishing nets, floating logs and the heron's strike. The further you swim, the faster the current flows, and new dangers join the river: pike, electric eels that only strike when you dive, and whirlpools that pull you in.
+
+Chain golden pellets to raise your multiplier up to x8, grab blue gems while diving, and pop bubbles for a shield, magnet, tide rush or double points.
+
+Controls
+- Phone: drag anywhere to steer, tap to dive
+- Computer: mouse to steer, click or Space to dive, arrow keys also steer, P or Esc to pause
+
+How far upstream can you swim?
+
+
+GENRE AND TAGS
+--------------
+Genre: Action
+Tags: arcade, endless-runner, casual, fish, mobile, singleplayer, 2d, cute
+
+
+PRICING
+-------
+No payments (free), or "Donate" if you want to accept tips.

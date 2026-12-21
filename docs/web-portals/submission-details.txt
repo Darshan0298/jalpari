@@ -1,0 +1,56 @@
+JALPARI - CRAZYGAMES SUBMISSION DETAILS
+Copy these into the CrazyGames Developer Portal when you submit.
+
+
+GAME TITLE
+----------
+Jalpari
+
+
+DESCRIPTION
+-----------
+Jalpari is an endless river runner where you guide a koi upstream. Tap to dive under fishing nets, floating logs and the heron's strike, dodge rocks, pike, electric eels and whirlpools, and chain golden pellets for combos up to ×8. Grab blue gems while diving and pop bubbles for a shield, magnet, tide rush or double points. The current never stops getting faster. How far can you swim?
+
+
+CONTROLS
+--------
+Desktop:
+  Move the mouse to steer
+  Left click or Space to dive
+  Arrow keys or WASD also steer
+  P or Esc to pause
+
+Mobile and tablet:
+  Drag anywhere to steer
+  Tap to dive
+
+
+CATEGORY AND TAGS
+-----------------
+Category: Arcade (or Casual)
+Tags: Endless runner, Fish, Animal, Dodge, Arcade, Skill, Mouse, Mobile
+
+
+SETTINGS IN THE UPLOAD FORM
+---------------------------
+Game type:            HTML5
+Files:                upload/index.html (the only file needed)
+Devices:              Desktop and mobile
+Orientation:          Works in both. Landscape on desktop, portrait on phones.
+Progress save:        Turn ON (the game saves best score, best distance and sound setting through the CrazyGames data module)
+SDK:                  CrazyGames SDK v3 is already included
+Exclusive:            Choose NON-exclusive if you also want itch.io, Playgama or other sites
+
+
+COVERS (upload all three)
+-------------------------
+covers/cover-landscape-1920x1080.png
+covers/cover-portrait-800x1200.png
+covers/cover-square-800x800.png
+
+
+PREVIEW VIDEOS (upload both)
+----------------------------
+videos/preview-video-landscape.mp4   1920 x 1080, 16:9, 17 seconds, no sound
+videos/preview-video-portrait.mp4    1080 x 1620, 2:3, 17 seconds, no sound
+Both open on the cover and show real gameplay.
