@@ -60,7 +60,7 @@ Content rating:         Answer the questionnaire honestly. The game has cartoon
 Target audience:        Choose the ages you really want to reach. Choosing ages
                         under 13 brings Google's stricter Families rules, which
                         matter most if you add ads later.
-Privacy policy URL:     The web address where you post privacy-policy.html
+Privacy policy URL:     https://darshan0298.github.io/jalpari/privacy-policy.html
 Contact email:          Your email (shown publicly on the store page)
 
 

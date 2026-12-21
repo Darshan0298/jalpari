@@ -7,7 +7,7 @@ Everything for the game is ready. You need a computer (Windows or Mac) for the b
 | Folder | What it is |
 |---|---|
 | `app-project/` | The Android app. The game is in `www/index.html`; `android/` is the Android Studio project. |
-| `store-listing/` | Store icon, feature graphic, 5 screenshots, the listing text to copy and paste, and the privacy policy page. |
+| `store-listing/` | Store icon, feature graphic, 5 screenshots and the listing text to copy and paste. |
 
 App details already set:
 
@@ -50,12 +50,13 @@ Play a few rounds: menu, play, dive, pause, back button, game over, restart.
 4. Choose **release** and press **Create**.
 5. The finished file is `app-project/android/app/release/app-release.aab`.
 
-## Step 5: Post the privacy policy online
+## Step 5: Privacy policy link
 
-Google needs a public web address for your privacy policy.
+Google needs a public web address for your privacy policy. It's already online through GitHub Pages:
 
-1. Open `store-listing/privacy-policy.html` and replace `your-email@example.com` with your real email.
-2. Put it online for free, for example as a page on Google Sites (sites.google.com) or GitHub Pages. Copy the page's web address.
+https://darshan0298.github.io/jalpari/privacy-policy.html
+
+To change it, edit `privacy-policy.html` at the top of the jalpari repo. GitHub updates the page within a minute or two.
 
 ## Step 6: Set up Google Play Console
 

@@ -4,7 +4,7 @@
 
 ![Jalpari gameplay](media/gameplay.gif)
 
-**▶ Play it free on itch.io: [darshan0298.itch.io/jalpari](https://darshan0298.itch.io/jalpari)**
+**▶ Play it free: [darshan0298.itch.io/jalpari](https://darshan0298.itch.io/jalpari)** or right here on [GitHub Pages](https://darshan0298.github.io/jalpari/)
 
 Jalpari (जलपरी) means "water fairy" or "mermaid" in Hindi.
 
@@ -58,7 +58,8 @@ Jalpari (जलपरी) means "water fairy" or "mermaid" in Hindi.
 | `android/` | The Capacitor project for Google Play |
 | `tools/` | Build scripts, plus the scripts that render covers, screenshots and preview videos |
 | `media/` | Covers, icons, screenshots and the gameplay GIF |
-| `docs/` | Store listing, privacy policy, and publishing guides for Google Play and the web portals |
+| `privacy-policy.html` | The privacy policy for the Android app ([live page](https://darshan0298.github.io/jalpari/privacy-policy.html)) |
+| `docs/` | Store listing and publishing guides for Google Play and the web portals |
 
 ### Run it
 
