@@ -34,7 +34,7 @@ rep('<p class="hint">On a computer: move the mouse to steer, click or press Spac
 rep('.stats span{font-size:13px;color:#4c6d70}',
     '.stats span{font-size:13px;color:#4c6d70}\n'
     '@media (min-aspect-ratio:1/1) and (min-width:700px){.ov{place-items:center end;padding-right:max(4vw,16px);background:linear-gradient(90deg,rgba(6,46,51,0) 45%,rgba(6,46,51,.45))}.card{width:min(420px,46vw)}}\n'
-    '@media (max-height:620px){.card{padding:14px 18px 12px;border-radius:22px}h1{font-size:38px}h2{font-size:24px;margin-bottom:6px}.deva{margin:0 0 4px!important;font-size:15px}.card p{margin:0 0 8px;font-size:14px}.how{gap:4px;margin-bottom:10px}.how li{font-size:13.5px;gap:10px}.how canvas{width:30px;height:30px}.pb{min-height:46px;font-size:20px}.hint{margin-top:6px!important;font-size:13px}.big{font-size:44px}.stats{margin:8px 0 10px;gap:6px}.stats b{font-size:19px}.stats div{padding:4px 8px}.pb.alt{margin-top:8px}}')
+    '@media (max-height:620px){.card{padding:14px 18px 12px;border-radius:22px}h1{font-size:38px}h2{font-size:24px;margin-bottom:6px}.deva{margin:0 0 4px!important;font-size:18px}.card p{margin:0 0 8px;font-size:14px}.how{gap:4px;margin-bottom:10px}.how li{font-size:13.5px;gap:10px}.how canvas{width:30px;height:30px}.pb{min-height:46px;font-size:20px}.hint{margin-top:6px!important;font-size:13px}.big{font-size:44px}.stats{margin:8px 0 10px;gap:6px}.stats b{font-size:19px}.stats div{padding:4px 8px}.pb.alt{margin-top:8px}}')
 
 # ---- storage + mute + SDK wrapper ----
 rep("const store={get(k,d){try{const v=localStorage.getItem(k);return v==null?d:v}catch(e){return d}},set(k,v){try{localStorage.setItem(k,String(v))}catch(e){}}};",

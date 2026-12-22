@@ -87,6 +87,6 @@ npx cap open android
 
 - **Darshan Patil**: game concept, direction, design decisions, playtesting and publishing.
 - Built with **[Claude](https://claude.ai)** (Anthropic), an AI assistant that wrote the code and drew the art in code from Darshan's direction.
-- Font: [Fredoka](https://fonts.google.com/specimen/Fredoka), under the SIL Open Font License (`tools/art/fonts/OFL.txt`).
+- Fonts: [Fredoka](https://fonts.google.com/specimen/Fredoka) and [Pacifico](https://fonts.google.com/specimen/Pacifico), both under the SIL Open Font License (`tools/art/fonts/OFL.txt`, `tools/art/fonts/OFL-Pacifico.txt`).
 
 © 2026 Darshan Patil. All rights reserved.
