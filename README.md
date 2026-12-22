@@ -85,8 +85,10 @@ npx cap open android
 
 ## Credits
 
-- **Darshan Patil**: game concept, direction, design decisions, playtesting and publishing.
-- Built with **[Claude](https://claude.ai)** (Anthropic), an AI assistant that wrote the code and drew the art in code from Darshan's direction.
+**Created by Darshan Patil:** concept and creative direction, the name Jalpari, the difficulty curve, the Calm Water power-up and its timing, naming the koi Dottie, playtesting, and launching the game on itch.io, GitHub and CrazyGames, with a Google Play release in progress.
+
+*Code and art built with [Claude](https://claude.ai) (Anthropic), an AI assistant, from Darshan's direction.*
+
 - Fonts: [Fredoka](https://fonts.google.com/specimen/Fredoka) and [Pacifico](https://fonts.google.com/specimen/Pacifico), both under the SIL Open Font License (`tools/art/fonts/OFL.txt`, `tools/art/fonts/OFL-Pacifico.txt`).
 
 © 2026 Darshan Patil. All rights reserved.
