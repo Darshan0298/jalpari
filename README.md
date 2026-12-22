@@ -15,7 +15,7 @@ Jalpari (जलपरी) means "water fairy" or "mermaid" in Hindi.
 - **Dive to dodge.** Tap to dive. Fishing nets, floating logs and the heron's strike only hit you at the surface, but electric eels only hit you underwater. Rocks, pike and whirlpools hit you in both.
 - **It never stops getting faster.** The current speeds up the further you swim, and new dangers join the river as you go: nets, pike, eels, the heron, then whirlpools.
 - **Combos and gems.** Chain golden pellets for a score multiplier up to ×8. Blue gems can only be grabbed while diving.
-- **Power-up bubbles.** Shield, magnet, tide rush and double points.
+- **Power-up bubbles.** Shield, magnet, tide rush, calm water (slows the river for a few seconds) and double points.
 - **Plays anywhere.** Phone or computer, portrait or landscape. Your best score is saved.
 
 | Controls | Phone | Computer |
