@@ -1,4 +1,13 @@
 // Store artwork for Jalpari, drawn with the game's own drawing code (window.__J).
+// "Dottie" name tag in Pacifico, drawn under the Jalpari title
+window.drawDottie = function (g, x, y, size, align) {
+  g.save(); g.textBaseline = 'middle'; g.textAlign = align || 'center'; g.lineJoin = 'round';
+  g.font = `400 ${Math.round(size)}px Pacifico`;
+  g.fillStyle = 'rgba(4,60,62,.35)'; g.fillText('Dottie', x + size * .05, y + size * .07);
+  g.lineWidth = size * .16; g.strokeStyle = '#0a5b63'; g.strokeText('Dottie', x, y);
+  g.fillStyle = '#ffe08a'; g.fillText('Dottie', x, y);
+  g.restore();
+};
 (() => {
 const J = window.__J, TAU = Math.PI * 2;
 let seed = 7;
@@ -126,6 +135,7 @@ window.ART = {
     g.fillStyle = 'rgba(4,60,62,.35)'; g.fillText('Jalpari', 64, 266);
     g.lineWidth = 16; g.strokeStyle = '#0a5b63'; g.strokeText('Jalpari', 56, 256);
     g.fillStyle = '#ffffff'; g.fillText('Jalpari', 56, 256);
+    window.drawDottie(g, 70, 352, 60, 'left');
     return cv.toDataURL('image/png');
   },
   splash(size) {
@@ -139,6 +149,7 @@ window.ART = {
     g.font = `700 ${Math.round(92 * k)}px Fredoka`;
     g.lineWidth = 12 * k; g.strokeStyle = '#0a5b63'; g.strokeText('Jalpari', size / 2, size * .64);
     g.fillStyle = '#ffffff'; g.fillText('Jalpari', size / 2, size * .64);
+    window.drawDottie(g, size / 2, size * .64 + 82 * k, 46 * k);
     return cv.toDataURL('image/png');
   }
 };
@@ -226,6 +237,7 @@ function title(g, x, y, size, align) {
   g.fillStyle = 'rgba(4,60,62,.35)'; g.fillText('Jalpari', x + size * .06, y + size * .08);
   g.lineWidth = size * .12; g.strokeStyle = '#0a5b63'; g.strokeText('Jalpari', x, y);
   g.fillStyle = '#ffffff'; g.fillText('Jalpari', x, y);
+  window.drawDottie(g, (align === 'left') ? x + size * .06 : x, y + size * .7, size * .42, align || 'center');
 }
 function banksH(g, w, h, k) {
   const bh = h * .1, edge = (x, top) => { const v = (Math.sin(x / k * .021) * 4 + Math.sin(x / k * .057 + 1.3) * 3) * k; return top ? bh + v : h - bh + v; };
@@ -284,11 +296,11 @@ A.cover = function (w, h, kind) {
     const k = w / 800;
     water(g, w, h, 0, 0, w, h, '#22c4b4', '#0a7c7d', k);
     pad(g, .86 * w, .86 * h, 120 * k, 2.4, true); pad(g, .1 * w, .62 * h, 70 * k, .6, false);
-    const ang = -Math.PI / 2 + .55, L = .5 * w;
-    ripples(g, .48 * w - Math.cos(ang) * L * .62, .62 * h - Math.sin(ang) * L * .62, 22 * k, k);
-    const f = koi(g, .48 * w, .62 * h, ang, L, 1.15, 22 * k);
-    [[.13, 1], [.27, .82]].forEach(([d, s]) => J.drawPelletAt(g, f.hx + Math.cos(ang) * L * d, f.hy + Math.sin(ang) * L * d, 17 * k * s));
-    title(g, w / 2, .17 * h, .22 * w);
+    const m = Math.min(w, h), wide = w > h * 1.1, ky = wide ? .68 * h : .62 * h;
+    const ang = -Math.PI / 2 + .55, L = .5 * m;
+    ripples(g, .48 * w - Math.cos(ang) * L * .62, ky - Math.sin(ang) * L * .62, 22 * k, k);
+    const f = koi(g, .48 * w, ky, ang, L, 1.15, 22 * k);
+    title(g, w / 2, (wide ? .15 : .17) * h, .22 * m);
   }
   return cv.toDataURL('image/png');
 };

@@ -64,8 +64,8 @@ rep("function pause(){\n  if(state!=='play')return;\n  state='pause';setOv('pz')
     "function pause(auto){\n  if(state!=='play')return;\n  state='pause';setOv('pz');if(auto!==true)gpStop();")
 rep("  state='play';setOv(null);last=performance.now();\n  if(ac)ac.resume().catch(()=>{});",
     "  state='play';setOv(null);last=performance.now();gpStart();\n  if(ac)ac.resume().catch(()=>{});")
-rep("  setOv(null);hud.classList.add('on');\n  queueToast('Swim, Jalpari!','Drag to steer · tap to dive');",
-    "  setOv(null);hud.classList.add('on');gpStart();\n  queueToast('Swim, Jalpari!',TOUCH?'Drag to steer · tap to dive':'Mouse to steer · click to dive');")
+rep("  setOv(null);hud.classList.add('on');\n  queueToast('Swim, Dottie!','Drag to steer · tap to dive');",
+    "  setOv(null);hud.classList.add('on');gpStart();\n  queueToast('Swim, Dottie!',TOUCH?'Drag to steer · tap to dive':'Mouse to steer · click to dive');")
 rep("  state='over';ts=1;\n  const s=Math.floor(score),nb=s>best;\n  if(nb){best=s;store.set('jalpari.best',best);}",
     "  state='over';ts=1;gpStop();\n  const s=Math.floor(score),nb=s>best,prevBest=best;\n  if(nb){best=s;store.set('jalpari.best',best);if(prevBest>0)cgCall(x=>x.game.happytime());}")
 # focus loss: pause the game but leave the platform's gameplay state alone

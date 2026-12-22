@@ -9,7 +9,7 @@ Jalpari
 
 DESCRIPTION
 -----------
-Jalpari is an endless river runner where you guide a koi upstream. Tap to dive under fishing nets, floating logs and the heron's strike, dodge rocks, pike, electric eels and whirlpools, and chain golden pellets for combos up to ×8. Grab blue gems while diving and pop bubbles for a shield, magnet, tide rush, calm water or double points. The current never stops getting faster. How far can you swim?
+Jalpari is an endless river runner where you guide Dottie the koi upstream. Tap to dive under fishing nets, floating logs and the heron's strike, dodge rocks, pike, electric eels and whirlpools, and chain golden pellets for combos up to ×8. Grab blue gems while diving and pop bubbles for a shield, magnet, tide rush, calm water or double points. The current never stops getting faster. How far can you swim?
 
 
 CONTROLS

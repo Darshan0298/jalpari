@@ -9,7 +9,7 @@ Jalpari
 
 SHORT DESCRIPTION OR TAGLINE
 ----------------------------
-Guide a koi up an endless river. Dive, dodge, and beat your best.
+Guide Dottie the koi up an endless river. Dive, dodge, and beat your best.
 
 
 CLASSIFICATION AND KIND
@@ -40,7 +40,7 @@ DESCRIPTION
 -----------
 Jalpari is an endless river runner with a twist: you can dive.
 
-Guide a bright koi upstream. Drag or move the mouse to steer, and tap, click or press Space to dive under fishing nets, floating logs and the heron's strike. The further you swim, the faster the current flows, and new dangers join the river: pike, electric eels that only strike when you dive, and whirlpools that pull you in.
+Guide Dottie, a bright koi, upstream. Drag or move the mouse to steer, and tap, click or press Space to dive under fishing nets, floating logs and the heron's strike. The further you swim, the faster the current flows, and new dangers join the river: pike, electric eels that only strike when you dive, and whirlpools that pull you in.
 
 Chain golden pellets to raise your multiplier up to x8, grab blue gems while diving, and pop bubbles for a shield, magnet, tide rush, calm water or double points.
 

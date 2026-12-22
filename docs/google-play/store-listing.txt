@@ -4,21 +4,21 @@ Copy each part into Play Console > Grow users > Store presence > Main store list
 
 APP NAME (max 30 characters)
 ----------------------------
-Jalpari: Koi River Run
+Jalpari: Dottie's River Run
 
 (Or just "Jalpari" if you prefer the short name.)
 
 
 SHORT DESCRIPTION (max 80 characters)
 -------------------------------------
-Guide a koi up an endless river. Dive under nets, dodge danger, beat your best!
+Guide Dottie the koi up an endless river. Dive, dodge danger, beat your best!
 
 
 FULL DESCRIPTION (max 4,000 characters)
 ---------------------------------------
 Jalpari is an endless river runner with a twist: you can dive.
 
-Guide a bright koi upstream through a living river. Drag to steer, then tap to dive under fishing nets, floating logs and the heron's strike. The further you swim, the faster the current flows, and new dangers join the river.
+Guide Dottie, a bright koi, upstream through a living river. Drag to steer, then tap to dive under fishing nets, floating logs and the heron's strike. The further you swim, the faster the current flows, and new dangers join the river.
 
 How to play
 • Drag anywhere to steer, so your finger never covers the koi

@@ -10,7 +10,7 @@ async def main():
         pg = await b.new_page(viewport={'width':400,'height':700})
         errs=[]; pg.on('pageerror', lambda e: errs.append(str(e)))
         await pg.goto(ART_URL+'harness.html')
-        await pg.evaluate("document.fonts.load('700 40px Fredoka')")
+        await pg.evaluate("Promise.all([document.fonts.load('700 40px Fredoka'),document.fonts.load('400 40px Pacifico')])")
         await pg.evaluate("document.fonts.ready")
         await pg.add_script_tag(path=ART+'/art.js')
         jobs = {'icon-only.png':"ART.icon(1024,'full')",'icon-foreground.png':"ART.icon(1024,'fg')",'icon-background.png':"ART.icon(1024,'bg')",

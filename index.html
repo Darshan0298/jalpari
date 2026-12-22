@@ -1005,7 +1005,7 @@ function start(){
   clampT();
   ts=1;shake=0;flash=0;state='play';hudS=hudM=hudD=-1;hudP=null;
   setOv(null);hud.classList.add('on');gpStart();
-  queueToast('Swim, Jalpari!',TOUCH?'Drag to steer · tap to dive':'Mouse to steer · click to dive');
+  queueToast('Swim, Dottie!',TOUCH?'Drag to steer · tap to dive':'Mouse to steer · click to dive');
 }
 function gpStart(){if(!CG.playing){CG.playing=true;cgCall(s=>s.game.gameplayStart());}}
 function gpStop(){if(CG.playing){CG.playing=false;cgCall(s=>s.game.gameplayStop());}}

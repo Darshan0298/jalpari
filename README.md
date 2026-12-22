@@ -1,6 +1,8 @@
 # Jalpari
 
-**An endless river runner where you can dive.** Guide a bright koi upstream, slip under nets and logs, and see how far you can swim before the current gets too fast.
+*Starring Dottie the koi*
+
+**An endless river runner where you can dive.** Guide Dottie, a bright koi, upstream, slip under nets and logs, and see how far you can swim before the current gets too fast.
 
 ![Jalpari gameplay](media/gameplay.gif)
 
