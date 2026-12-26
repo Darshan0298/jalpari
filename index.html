@@ -87,6 +87,34 @@ h2{font-size:30px;line-height:1.05;margin:0 0 10px;color:var(--ink);font-weight:
 .stats span{font-size:13px;color:#4c6d70}
 @media (min-aspect-ratio:1/1) and (min-width:700px){.ov{place-items:center end;padding-right:max(4vw,16px);background:linear-gradient(90deg,rgba(6,46,51,0) 45%,rgba(6,46,51,.45))}.card{width:min(420px,46vw)}}
 @media (max-height:620px){.card{padding:14px 18px 12px;border-radius:22px}h1{font-size:38px}h2{font-size:24px;margin-bottom:6px}.deva{margin:0 0 4px!important;font-size:18px}.card p{margin:0 0 8px;font-size:14px}.how{gap:4px;margin-bottom:10px}.how li{font-size:13.5px;gap:10px}.how canvas{width:30px;height:30px}.pb{min-height:46px;font-size:20px}.hint{margin-top:6px!important;font-size:13px}.big{font-size:44px}.stats{margin:8px 0 10px;gap:6px}.stats b{font-size:19px}.stats div{padding:4px 8px}.pb.alt{margin-top:8px}}
+.prow{display:flex;gap:10px;align-items:stretch}
+.prow .pb{flex:1 1 auto}
+.pb.tb{flex:0 0 60px;width:60px;padding:0;display:grid;place-items:center;background:var(--gold);color:#5a3a00;box-shadow:0 5px 0 #d49a12}
+.pb.tb:active{box-shadow:0 2px 0 #d49a12}
+.pb.tb svg{width:28px;height:28px}
+.pb.tb[hidden]{display:none}
+.rk{font-weight:600;color:var(--deep)!important;margin:10px 0 0!important;font-size:16px}
+.rk[hidden]{display:none}
+.rk button{font:inherit;color:var(--koi);background:none;border:0;padding:0;text-decoration:underline;cursor:pointer}
+#nm,#lb{z-index:40}
+#nm{place-items:start center;padding-top:calc(env(safe-area-inset-top,0px) + 24px);background:rgba(6,46,51,.55)}
+#lb{background:rgba(6,46,51,.55);place-items:center}
+.nmi{display:block;width:100%;font:600 22px/1.2 Fredoka,system-ui,sans-serif;color:var(--ink);background:#fff;border:3px solid #c4d6d3;border-radius:16px;padding:12px 14px;margin:4px 0 6px;text-align:center;-webkit-user-select:text;user-select:text;outline:0}
+.nmi:focus{border-color:var(--koi)}
+.nme{min-height:20px;font-size:14px;color:#c0392b!important;margin:0 0 10px!important}
+.lbl{list-style:none;margin:0 0 12px;padding:0;max-height:min(52vh,420px);overflow:auto;text-align:left;border-radius:16px;background:#fff}
+.lbl li{display:grid;grid-template-columns:42px minmax(0,1fr) auto;gap:8px;align-items:center;padding:9px 12px;border-bottom:1px solid #eef3f2;font-size:16px;color:var(--ink)}
+.lbl li:last-child{border-bottom:0}
+.lbl li b{font-weight:700;color:var(--deep);text-align:center}
+.lbl li span{overflow:hidden;text-overflow:ellipsis;white-space:nowrap;font-weight:500}
+.lbl li em{font-style:normal;font-weight:700;text-align:right;line-height:1.1}
+.lbl li em small{display:block;font-weight:500;font-size:12px;color:#4c6d70}
+.lbl li.me{background:#fff1c2}
+.lbl li.gap{display:block;text-align:center;color:#8aa3a4;padding:4px}
+.lbl .msg{display:block;padding:22px 14px;text-align:center;color:#4c6d70}
+.lbsub{font-size:14px;margin:-6px 0 12px!important}
+.lbme{font-size:14px;margin:0 0 12px!important}
+.lbme button{font:inherit;color:var(--koi);background:none;border:0;padding:0;text-decoration:underline;cursor:pointer}
 </style>
 <section class="ov on" id="menu">
   <div class="card">
@@ -98,7 +126,7 @@ h2{font-size:30px;line-height:1.05;margin:0 0 10px;color:var(--ink);font-weight:
       <li><canvas data-icon="pellet"></canvas>Chain pellets for up to ×8. Blue gems can only be grabbed while diving.</li>
       <li><canvas data-icon="bubble"></canvas>Bubbles hold a shield, magnet, tide rush, calm water or double points.</li>
     </ul>
-    <button class="pb" id="play">Play</button>
+    <div class="prow"><button class="pb" id="play">Play</button><button class="pb tb" id="lbtn" aria-label="Leaderboard" hidden><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M7 3h10v2h3a1 1 0 0 1 1 1v2a5 5 0 0 1-4.2 4.93A5 5 0 0 1 13 15.9V18h3a1 1 0 0 1 1 1v2H7v-2a1 1 0 0 1 1-1h3v-2.1a5 5 0 0 1-3.8-2.97A5 5 0 0 1 3 8V6a1 1 0 0 1 1-1h3V3Zm10 4v3.82A3 3 0 0 0 19 8V7h-2ZM5 7v1a3 3 0 0 0 2 2.82V7H5Z"/></svg></button></div>
     <p class="hint" id="hint">Move the mouse to steer. Click or press Space to dive.</p>
     <p class="mbest" id="mbest"></p>
   </div>
@@ -118,13 +146,35 @@ h2{font-size:30px;line-height:1.05;margin:0 0 10px;color:var(--ink);font-weight:
     <h2 id="gotitle">Bonked a rock</h2>
     <div class="big" id="gscore">0</div>
     <span class="nb" id="gnb" hidden>New best!</span>
+    <p class="rk" id="grank" hidden></p>
     <div class="stats">
       <div><b id="gbest">0</b><span>Best score</span></div>
       <div><b id="gdist">0 m</b><span id="gbd">Distance</span></div>
       <div><b id="gpel">0</b><span>Pellets and gems</span></div>
       <div><b id="gcombo">0</b><span>Longest combo</span></div>
     </div>
-    <button class="pb" id="again">Swim again</button>
+    <div class="prow"><button class="pb" id="again">Swim again</button><button class="pb tb" id="lbtn2" aria-label="Leaderboard" hidden><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M7 3h10v2h3a1 1 0 0 1 1 1v2a5 5 0 0 1-4.2 4.93A5 5 0 0 1 13 15.9V18h3a1 1 0 0 1 1 1v2H7v-2a1 1 0 0 1 1-1h3v-2.1a5 5 0 0 1-3.8-2.97A5 5 0 0 1 3 8V6a1 1 0 0 1 1-1h3V3Zm10 4v3.82A3 3 0 0 0 19 8V7h-2ZM5 7v1a3 3 0 0 0 2 2.82V7H5Z"/></svg></button></div>
+  </div>
+</section>
+
+<section class="ov" id="nm" aria-labelledby="nmh">
+  <div class="card">
+    <h2 id="nmh">Your nickname</h2>
+    <p>It goes on the leaderboard so other players can try to beat you. 3 to 12 letters or numbers. Please don't use your full real name.</p>
+    <input class="nmi" id="nmi" type="text" maxlength="12" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false" enterkeyhint="done" aria-label="Nickname" placeholder="e.g. KoiKing_7">
+    <p class="nme" id="nme" role="alert"></p>
+    <button class="pb" id="nms">Save</button>
+    <button class="pb alt" id="nmk">Skip for now</button>
+  </div>
+</section>
+
+<section class="ov" id="lb" aria-labelledby="lbh">
+  <div class="card">
+    <h2 id="lbh">Leaderboard</h2>
+    <p class="lbsub">All-time best runs</p>
+    <ol class="lbl" id="lbl"></ol>
+    <p class="lbme" id="lbme"></p>
+    <button class="pb" id="lbc">Close</button>
   </div>
 </section>
 
@@ -997,7 +1047,7 @@ function updateMenuBest(){
   $('mbest').textContent=best>0?'Best: '+best.toLocaleString()+' points · '+Math.floor(bestD).toLocaleString()+' m':'';
 }
 function start(){
-  audioInit();
+  audioInit();lbClose();lbBegin();
   obs=[];items=[];herons=[];parts=[];texts=[];rips=[];tq.length=0;tqT=0;
   dist=0;score=0;combo=0;comboT=0;maxCombo=0;pellets=0;runT=0;prevMult=1;mile=500;un={};forceK=null;
   tObs=1.3;tPel=.3;tPow=7;tHer=5;tCalm=CALM_FIRST;
@@ -1032,7 +1082,7 @@ function gameOver(){
   $('gpel').textContent=pellets;
   $('gcombo').textContent=maxCombo;
   $('gnb').hidden=!nb;
-  hud.classList.remove('on');setOv('go');updateMenuBest();
+  hud.classList.remove('on');setOv('go');updateMenuBest();lbFinish(s,Math.floor(dist));
   dist=0;fish.x=W/2;fish.y=H+60;fish.dive=0;fish.z=0;fish.rush=0;fish.calm=0;fish.mag=0;fish.shield=false;
   herons=[];
 }
@@ -1077,20 +1127,21 @@ const endPtr=e=>{
 cv.addEventListener('pointerup',endPtr);
 cv.addEventListener('pointercancel',endPtr);
 addEventListener('keydown',e=>{
+  if(lbModal){if(e.key==='Escape'){lbClose();e.preventDefault();}return;}
   const k=e.key.length===1?e.key.toLowerCase():e.key;
   if(['ArrowUp','ArrowDown','ArrowLeft','ArrowRight',' '].includes(k))e.preventDefault();
   keys[k]=true;
   if(k==='Escape'||k==='p'){if(state==='play')pause(false);else if(state==='pause')resume();return;}
   if(k===' '&&state==='play'){dive();return;}
   if(k===' '&&state==='pause'){resume();return;}
-  if((k==='Enter'||k===' ')&&(state==='menu'||state==='over')&&!(document.activeElement&&document.activeElement.tagName==='BUTTON'))start();
+  if((k==='Enter'||k===' ')&&(state==='menu'||state==='over')&&!(document.activeElement&&document.activeElement.tagName==='BUTTON'))go();
 });
 addEventListener('keyup',e=>{keys[e.key.length===1?e.key.toLowerCase():e.key]=false;});
 addEventListener('blur',()=>{for(const k in keys)keys[k]=false;pause(true);});
 document.addEventListener('visibilitychange',()=>{if(document.hidden)pause(true);});
 addEventListener('resize',resize);
-$('play').addEventListener('click',start);
-$('again').addEventListener('click',start);
+$('play').addEventListener('click',()=>go());
+$('again').addEventListener('click',()=>go());
 $('restart').addEventListener('click',start);
 $('resume').addEventListener('click',resume);
 $('pause').addEventListener('click',()=>{audioInit();pause(false);});
@@ -1098,6 +1149,141 @@ $('snd').addEventListener('click',()=>{
   muted=!muted;store.set('jalpari.muted',muted?'1':'0');
   audioInit();applyGain();setSoundIcon();
 });
+
+/* ---------- online leaderboard ---------- */
+const LB_CFG={url:'https://xtbrycotigwfooxrzrly.supabase.co',key:'sb_publishable_cK_mjLVB9knmGzd18_h-Tw_WIF9-gXN'};
+const LB_ON=!!(LB_CFG.url&&LB_CFG.key&&!LB_CFG.off);
+function uuid4(){
+  if(window.crypto&&crypto.randomUUID)return crypto.randomUUID();
+  const b=new Uint8Array(16);(window.crypto||{getRandomValues:a=>{for(let i=0;i<a.length;i++)a[i]=Math.random()*256|0;return a;}}).getRandomValues(b);
+  b[6]=(b[6]&15)|64;b[8]=(b[8]&63)|128;
+  const h=[...b].map(x=>x.toString(16).padStart(2,'0')).join('');
+  return h.slice(0,8)+'-'+h.slice(8,12)+'-'+h.slice(12,16)+'-'+h.slice(16,20)+'-'+h.slice(20);
+}
+let lbDev=store.get('jalpari.dev','');
+if(!/^[0-9a-f-]{36}$/i.test(lbDev)){lbDev=uuid4();store.set('jalpari.dev',lbDev);}
+let lbName=store.get('jalpari.name','')||'';
+let lbSkip=false,lbTicket=null,lbRun=0,lbPending=null,lbAfter=null,lbModal=null,lbBusy=false;
+async function lbCall(fn,args){
+  const h={'Content-Type':'application/json',apikey:LB_CFG.key};
+  if(!/^sb_/.test(LB_CFG.key))h.Authorization='Bearer '+LB_CFG.key;
+  const ctl=window.AbortController?new AbortController():null;
+  const t=setTimeout(()=>ctl&&ctl.abort(),9000);
+  try{
+    const r=await fetch(LB_CFG.url.replace(/\/+$/,'')+'/rest/v1/rpc/'+fn,{method:'POST',headers:h,body:JSON.stringify(args),signal:ctl?ctl.signal:undefined});
+    if(!r.ok)throw new Error('HTTP '+r.status);
+    return await r.json();
+  }finally{clearTimeout(t);}
+}
+function lbOpen(id){lbModal=id;for(const o of ['nm','lb'])$(o).classList.toggle('on',o===id);}
+function lbClose(){lbModal=null;$('nm').classList.remove('on');$('lb').classList.remove('on');}
+function go(){
+  if(LB_ON&&!lbName&&!lbSkip){openName(()=>start());return;}
+  start();
+}
+function lbBegin(){
+  lbTicket=null;lbPending=null;
+  if(!LB_ON)return;
+  const id=++lbRun;
+  const ask=(again)=>lbCall('jalpari_start_run',{p_device:lbDev}).then(r=>{
+    if(id!==lbRun)return;
+    if(r&&r.ok)lbTicket=r.ticket;
+    else if(r&&r.error==='Too fast'&&!again)setTimeout(()=>ask(true),1200);
+  }).catch(()=>{});
+  ask(false);
+}
+function rankText(r){
+  const of=r.players>1?' of '+r.players.toLocaleString()+' players':'';
+  return (r.new_best?'New record! ':'')+'You are #'+r.rank.toLocaleString()+of;
+}
+function lbFinish(s,d){
+  const el=$('grank');
+  if(!LB_ON){el.hidden=true;return;}
+  const run={score:s,dist:d,ticket:lbTicket,id:lbRun};
+  if(!lbName){
+    lbPending=run.ticket?run:null;
+    el.hidden=false;
+    el.innerHTML='<button type="button" id="grname">Add a nickname</button> to join the leaderboard';
+    $('grname').addEventListener('click',()=>openName(null));
+    return;
+  }
+  lbSubmit(run);
+}
+function lbSubmit(run){
+  const el=$('grank');el.hidden=false;
+  if(!run.ticket){el.textContent='Leaderboard is offline right now';return;}
+  el.textContent='Saving to the leaderboard…';
+  lbCall('jalpari_submit',{p_device:lbDev,p_ticket:run.ticket,p_score:run.score,p_dist:run.dist}).then(r=>{
+    if(run.id!==lbRun)return;
+    if(r&&r.ok){el.textContent=rankText(r);lbCache=null;}
+    else if(r&&r.error==='Pick a nickname first'){lbName='';store.set('jalpari.name','');el.textContent='Pick a nickname to join the leaderboard';}
+    else el.textContent='This run was not saved to the leaderboard';
+  }).catch(()=>{if(run.id===lbRun)el.textContent='Leaderboard is offline right now';});
+}
+function openName(after){
+  lbAfter=after;
+  $('nmi').value=lbName||'';$('nme').textContent='';
+  $('nms').textContent=after?'Save and play':'Save';
+  $('nmk').textContent=after?'Skip for now':'Cancel';
+  lbOpen('nm');
+  setTimeout(()=>{try{$('nmi').focus();}catch(e){}},60);
+}
+function saveName(){
+  if(lbBusy)return;
+  const v=$('nmi').value.trim();
+  if(!/^[A-Za-z0-9_-]{3,12}$/.test(v)){$('nme').textContent='Use 3 to 12 letters, numbers, _ or -';return;}
+  if(!LB_ON){lbName=v;store.set('jalpari.name',v);nameDone();return;}
+  lbBusy=true;$('nms').textContent='Saving…';$('nme').textContent='';
+  lbCall('jalpari_set_name',{p_device:lbDev,p_name:v}).then(r=>{
+    lbBusy=false;
+    if(r&&r.ok){lbName=r.name;store.set('jalpari.name',lbName);lbCache=null;nameDone();}
+    else{$('nme').textContent=(r&&r.error)||'Could not save that name';$('nms').textContent=lbAfter?'Save and play':'Save';}
+  }).catch(()=>{lbBusy=false;$('nme').textContent='Leaderboard is offline. Try again later.';$('nms').textContent=lbAfter?'Save and play':'Save';});
+}
+function nameDone(){
+  const after=lbAfter;lbAfter=null;lbClose();
+  if(lbPending&&state==='over'){const run=lbPending;lbPending=null;lbSubmit(run);}
+  if(lbReturn){lbReturn=false;openBoard();return;}
+  if(after)after();
+}
+function skipName(){
+  const after=lbAfter;lbAfter=null;lbClose();
+  if(after){lbSkip=true;after();}
+  else if(lbReturn){lbReturn=false;openBoard();}
+}
+let lbCache=null,lbCacheT=0,lbReturn=false;
+function esc(t){return String(t).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));}
+function row(e){
+  const medal=['','🥇','🥈','🥉'][e.rank]||('#'+e.rank);
+  return '<li'+(e.me?' class="me"':'')+'><b>'+medal+'</b><span>'+esc(e.name)+(e.me?' (you)':'')+'</span><em>'+e.score.toLocaleString()+'<small>'+e.dist.toLocaleString()+' m</small></em></li>';
+}
+function renderBoard(d){
+  const top=(d&&d.top)||[];
+  let h=top.map(row).join('');
+  if(d&&d.me&&!top.some(e=>e.me))h+='<li class="gap">⋯</li>'+row(Object.assign({me:true},d.me));
+  $('lbl').innerHTML=h||'<li class="msg">No scores yet. Be the first!</li>';
+  const me=$('lbme');
+  if(lbName)me.innerHTML='Playing as <b>'+esc(lbName)+'</b> · <button type="button" id="lbname">Change name</button>';
+  else me.innerHTML='<button type="button" id="lbname">Pick a nickname</button> to join';
+  $('lbname').addEventListener('click',()=>{lbReturn=true;openName(null);});
+  const mine=top.find(e=>e.me);if(mine){const li=$('lbl').querySelector('.me');if(li&&li.scrollIntoView)li.scrollIntoView({block:'nearest'});}
+}
+function openBoard(){
+  lbOpen('lb');
+  if(lbCache&&performance.now()-lbCacheT<15000){renderBoard(lbCache);return;}
+  $('lbl').innerHTML='<li class="msg">Loading…</li>';$('lbme').textContent='';
+  lbCall('jalpari_leaderboard',{p_device:lbDev,p_limit:50}).then(d=>{
+    lbCache=d;lbCacheT=performance.now();if(lbModal==='lb')renderBoard(d);
+  }).catch(()=>{if(lbModal==='lb'){$('lbl').innerHTML='<li class="msg">The leaderboard is offline right now. Your best score is still saved on this device.</li>';$('lbme').textContent='';}});
+}
+if(LB_ON){$('lbtn').hidden=false;$('lbtn2').hidden=false;}
+$('lbtn').addEventListener('click',openBoard);
+$('lbtn2').addEventListener('click',openBoard);
+$('lbc').addEventListener('click',lbClose);
+$('nms').addEventListener('click',saveName);
+$('nmk').addEventListener('click',skipName);
+$('nmi').addEventListener('keydown',e=>{e.stopPropagation();if(e.key==='Enter'){e.preventDefault();saveName();}});
+$('nmi').addEventListener('input',()=>{$('nme').textContent='';});
 
 /* ---------- loop & boot ---------- */
 function frame(now){

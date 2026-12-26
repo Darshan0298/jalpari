@@ -58,6 +58,8 @@ rep("  audioInit();if(master)master.gain.value=muted?0:.55;setSoundIcon();",
     "  audioInit();applyGain();setSoundIcon();")
 
 # ---- gameplay start / stop events ----
+if CG:
+    rep("const LB_ON=!!(LB_CFG.url&&LB_CFG.key&&!LB_CFG.off);", "const LB_ON=false;")
 rep("function pause(){\n  if(state!=='play')return;\n  state='pause';setOv('pz');",
     "function gpStart(){if(!CG.playing){CG.playing=true;cgCall(s=>s.game.gameplayStart());}}\n"
     "function gpStop(){if(CG.playing){CG.playing=false;cgCall(s=>s.game.gameplayStop());}}\n"

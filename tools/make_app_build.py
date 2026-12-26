@@ -46,9 +46,9 @@ rep('<section class="ov" id="go">',
     '''<section class="ov" id="pv">
   <div class="card">
     <h2>Privacy</h2>
-    <p class="pv">Jalpari does not collect, store or share any personal information.</p>
-    <p class="pv">Your best score, best distance and sound setting are saved only on this device. Uninstalling the game deletes them.</p>
-    <p class="pv">The game has no ads, no accounts and no tracking, and it works offline.</p>
+    <p class="pv">Jalpari has an optional online leaderboard. If you pick a nickname, your nickname, a random player ID and your scores are stored online with our database provider, Supabase, and other players can see your nickname and best score.</p>
+    <p class="pv">If you skip the nickname, nothing leaves this device. Your best score, distance, sound setting and nickname are also saved on this device.</p>
+    <p class="pv">No ads, no accounts, no tracking. Full policy: darshan0298.github.io/jalpari/privacy-policy.html</p>
     <p class="pv">Questions? Use the developer contact on the Jalpari Google Play page.</p>
     <button class="pb" id="pvclose">Back</button>
   </div>
@@ -73,6 +73,7 @@ rep("$('snd').addEventListener('click',()=>{",
     "$('privacy').addEventListener('click',()=>setOv('pv'));\n"
     "$('pvclose').addEventListener('click',()=>setOv(state==='over'?'go':'menu'));\n"
     "function backButton(){\n"
+    "  if(lbModal){lbClose();return;}\n"
     "  if($('pv').classList.contains('on')){setOv(state==='over'?'go':'menu');return;}\n"
     "  if(state==='play'){pause();return;}\n"
     "  if(state==='pause'){resume();return;}\n"
